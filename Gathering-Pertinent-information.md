@@ -123,3 +123,15 @@ https://www.instructables.com/Automatic-Waste-Sorting-Machine
 ![](https://hackster.imgix.net/uploads/attachments/712905/blob_l9jDueAhRd.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
 ## Reference
 https://create.arduino.cc/projecthub/mircemk/arduino-m-m-and-skittles-color-sorter-abb693
+##6. Marble Sorter Project 
+## Materials used
+1. Light-Sensor, this would be used to detect the light going through and see what command it should do for each value.
+1. Next, I could use a servo next to the light sensor that would make it so that one marble can be scanned at a time.
+1. After that the marble would move down a ramp and into a long motor moving platform which would move according to the light sensor value.
+1. This platform would be composed of multiple sections (6 in total for each of the marbles.)
+1. There will also be a size section once the marbles go down the ramp that would divide them by size, since some marbles have similar light sensor values but the same size.
+1. Another way I could do that is by making it so one of the sections on the platform was divided by size as a lower part of the section could be holding other marbles.
+## Image
+![](https://s3-eu-west-1.amazonaws.com/s4.thingpic.com/images/KM/rz3fREZXYYbmip4hcSnHZL76.jpeg)
+## Reference
+https://www.bulbapp.com/u/marble-sorter-project-engineering-2-semester-1
