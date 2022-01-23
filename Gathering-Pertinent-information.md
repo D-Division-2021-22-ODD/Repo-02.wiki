@@ -1,4 +1,4 @@
-## # PRESENTING THE GATHERED INFORMATION....
+## ## # PRESENTING THE GATHERED INFORMATION....
 ## 1. Coin Sorting Machine using Arduino
 ## Materials used
 1. Arduino UNO
@@ -82,3 +82,28 @@ https://www.instructables.com/Screw-Sorting-Machine/
 ![](https://hackster.imgix.net/uploads/attachments/1321557/image_aQ4MidyiAv.png?auto=compress%2Cformat&w=680&h=510&fit=max)
 ## reference
 https://create.arduino.cc/projecthub/kutluhan-aktar/vegetables-and-fruits-ripeness-detection-by-color-w-tf-041f92?ref=search&ref_id=sorting%20machine&offset=5
+## 4. Automatic Waste Sorting Machine
+## Materials used
+ One Arduino Uno
+
+• One Prototyping Board
+
+• Soldering material + equipments
+
+• Wires, jump wires
+
+• One Inductive Sensor
+
+• One Capacitive Sensor
+
+• One Ultrasonic Sensor
+
+• Two Servo motors
+
+• One Step Down Converter
+
+• One 6V Power Supply
+## Image
+![](https://content.instructables.com/ORIG/FB8/EZV1/K4P8HUR8/FB8EZV1K4P8HUR8.jpg?auto=webp&frame=1&width=621&fit=bounds&md=05bffe60a913d27d521b58e72bd57356)
+## Reference
+https://www.instructables.com/Automatic-Waste-Sorting-Machine
