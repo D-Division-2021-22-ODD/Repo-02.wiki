@@ -1,4 +1,4 @@
-# PRESENTING THE GATHERED INFORMATION....
+## # PRESENTING THE GATHERED INFORMATION....
 ## 1. Coin Sorting Machine using Arduino
 ## Materials used
 1. Arduino UNO
@@ -51,3 +51,34 @@ https://circuitdigest.com/microcontroller-projects/arduino-coin-sorter-and-count
 ![](https://content.instructables.com/ORIG/FRZ/2DR6/JRGOIVIN/FRZ2DR6JRGOIVIN.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=c343fcd70a36c180bbcccae69017f3cd)
 ## Reference
 https://www.instructables.com/Screw-Sorting-Machine/
+## 3.Vegetables and Fruits Ripeness Detection by Color 
+## Materials used	
+1. Arduino Nano 33 IoT
+	
+1. DFRobot AS7341 11-Channel Visible Light Sensor
+
+1. 02ah3161 501 7vxp1jlkhu	
+1. Raspberry Pi 4 Model B
+1. Raspberry Pi 3B+ or 4
+
+1. 770a4970 1 1 1619x1080 mla7tedwjy	
+1. Raspberry Pi 3 Model B+
+1. Raspberry Pi 3B+ or 4	
+11. 10K Potentiometer (Long-Shaft)
+	
+1. Potentiometer Knob
+	
+1. SparkFun Button (6x6)
+
+1. Kingbright wp7113sgd	
+1. 5 mm LED: Green
+
+1. Kingbright wp7113srd d image	
+1. 5 mm LED: Red
+	
+1. Adafruit industries ada239 image 75px	
+1. Solderless Breadboard Full Size
+## Image
+![](https://hackster.imgix.net/uploads/attachments/1321557/image_aQ4MidyiAv.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+## reference
+https://create.arduino.cc/projecthub/kutluhan-aktar/vegetables-and-fruits-ripeness-detection-by-color-w-tf-041f92?ref=search&ref_id=sorting%20machine&offset=5
