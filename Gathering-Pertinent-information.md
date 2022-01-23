@@ -107,3 +107,19 @@ https://create.arduino.cc/projecthub/kutluhan-aktar/vegetables-and-fruits-ripene
 ![](https://content.instructables.com/ORIG/FB8/EZV1/K4P8HUR8/FB8EZV1K4P8HUR8.jpg?auto=webp&frame=1&width=621&fit=bounds&md=05bffe60a913d27d521b58e72bd57356)
 ## Reference
 https://www.instructables.com/Automatic-Waste-Sorting-Machine
+## 5.Arduino M&M and Skittles Color Sorter
+## Materials used
+1. Arduino Nano R3
+1. tcs3200 colour sensor
+1. Texas instruments l293dne image	
+1. Texas Instruments Dual H-Bridge motor drivers L293D
+1. geared stepper motor
+1. Sg90 servo motor 180 degrees sg90 micro	
+1. SG90 Micro-servo motor
+1. NECESSARY TOOLS AND MACHINES
+1. 09507 01	
+1. Soldering iron (generic)
+## Image
+![](https://hackster.imgix.net/uploads/attachments/712905/blob_l9jDueAhRd.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
+## Reference
+https://create.arduino.cc/projecthub/mircemk/arduino-m-m-and-skittles-color-sorter-abb693
