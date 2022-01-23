@@ -135,3 +135,15 @@ https://create.arduino.cc/projecthub/mircemk/arduino-m-m-and-skittles-color-sort
 ![](https://s3-eu-west-1.amazonaws.com/s4.thingpic.com/images/KM/rz3fREZXYYbmip4hcSnHZL76.jpeg)
 ## Reference
 https://www.bulbapp.com/u/marble-sorter-project-engineering-2-semester-1
+## 7.DIY Nut sorting machine
+## Materials used
+1. BO DC motor
+1. DC motor speed control board
+1. 12mm wood
+1. ON/OFF Switch
+1. potentiometer
+1. 8mm shaft holder 
+## Image
+![](https://hackster.imgix.net/uploads/attachments/1337277/_ypFh7Y5Y2N.blob?auto=&format=jpg)
+## Reference
+https://www.youtube.com/watch?v=8R0kYoGLE1c&ab_channel=MrInnovative
