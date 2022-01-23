@@ -1,5 +1,5 @@
 # PRESENTING THE GATHERED INFORMATION....
-## Coin Sorting Machine using Arduino
+## 1. Coin Sorting Machine using Arduino
 ## Materials used
 1. Arduino UNO
 1. IR sensor
@@ -11,3 +11,43 @@
 ![](https://circuitdigest.com/sites/default/files/projectimage_mic/Arduino-based-Coin-Sorting-Machine.jpg)
 ## Reference
 https://circuitdigest.com/microcontroller-projects/arduino-coin-sorter-and-counter
+## 2.Screw Sorting Machine
+## Materials used
+1. Plywood 3mm (1 m2)
+1. Plywood 6mm (300 x 200 mm)
+1. White translucent plastic 4mm (500 x 250 mm)
+1. Computer (I am trying to move to raspberry pi)
+1. Webcam (Logitech HD T20p, anyone should work)
+1. Arduino with 4 PWM output / analogWrite (three servos and the electromagnet coil) (I use the ProTrinket 5V)
+1. Prototyping board
+1. Electronic wire (2m)
+1. Switching transistor (any transistor that can drive a 2W coil) (I have S8050)
+1. Diode (Schottky is better)
+1. 2 resistors (100Ω, 330Ω)
+1. Power supply 5V, 2A
+1. Servo micro (width 13 length 29 mm)
+1. 2 servos standard (width 20 length 38 mm)
+1. Wood glue
+1. 4 metallic corner with screws (optional)
+1. Wooden rod (30 x 20 x 2400)
+1. Hot glue
+1. Enamelled copper wire (0.2, 0.3 mm diameter, 5m)(old transformer?)
+1. Soft iron (16 x 25 x4 mm)
+1. 3 light bulbs with socket
+1. Connector strip (230V, 6 elements)
+1. Electric wire with socket (230V) (2 m)
+1. Bearing 625ZZ (inside diameter 5mm, outside diameter 16 mm, height 5mm)
+1. Bearing 608ZZ (inside diameter 8mm, outside diameter 22 mm, height 7mm)
+1. Bearing rb-lyn-317 (inside diameter 3mm, outside diameter 8 mm, height 4mm)
+1. Timing belt GT2 (2mm pitch, 6mm wide, 650 mm)
+1. Screw M5 x 35
+1. Screw M8 x 40
+1. 8 screws M3 x 15
+1. 4 screws M4 x 60
+1. 6 wood screws 2 x 8 mm
+1. Screw M3 x 10
+1. Relay board module (directly controllable by controller)
+## image
+![](https://content.instructables.com/ORIG/FRZ/2DR6/JRGOIVIN/FRZ2DR6JRGOIVIN.jpg?auto=webp&frame=1&width=467&height=1024&fit=bounds&md=c343fcd70a36c180bbcccae69017f3cd)
+## Reference
+https://www.instructables.com/Screw-Sorting-Machine/
