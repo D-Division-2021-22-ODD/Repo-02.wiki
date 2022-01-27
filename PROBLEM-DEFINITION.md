@@ -77,7 +77,7 @@ The machine should not exceed more than 2 cubic feet, should be able to sort 20 
 |6|move the coin|
 |7|store the coin|
 
-### Problem definition version 1.2:
+### Problem definition version 1.3:
 
 Design a semi-automatic coin sorting machine, which is able to do accurate and hygienic sorting process, it should be portable and user-friendly.
 The machine should not exceed more than 2 cubic feet, should be able to sort 20 coins per minute, cost of machine should not exceed more than 4000 and should work for 8 hours continuously. It should alert after the end of process and coin level dropped in machine.
