@@ -23,23 +23,23 @@
 ## justification for the score given
 |design.no|objective|score alloted|justification for the score|
 |---------|---------|-------------|---------------------------|
-|1|safety|
-||easy of use|
-||portability|
-||use of standard materials|
-||cost|
-|2|safety|
-||easy of use|
-||portability|
-||use of standard materials|
-||cost|
-|3|safety|
-||easy of use|
-||portability|
-||use of standard materials|
-||cost|
-|4|safety|
-||easy of use|
-||portability|
-||use of standard materials|
-||cost|
+|1|safety|8|
+||easy of use|4|
+||portability|0|
+||use of standard materials|3|
+||cost|5|
+|2|safety|8|
+||easy of use|3|
+||portability|-1|
+||use of standard materials|3|
+||cost|7|
+|3|safety|datum|
+||easy of use|datum|
+||portability|datum|
+||use of standard materials|datun|
+||cost|datum|
+|4|safety|10|
+||easy of use|6|
+||portability|2|
+||use of standard materials|4|
+||cost|8|
