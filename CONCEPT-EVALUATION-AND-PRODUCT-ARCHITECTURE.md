@@ -19,3 +19,27 @@
 |score(+)||1|2|0|7|
 |score(-)||4|5|0|0|
 |total|23|20|20|0|30|
+
+## justification for the score given
+|design.no|objective|score alloted|justification for the score|
+|---------|---------|-------------|---------------------------|
+|1|safety|
+||easy of use|
+||portability|
+||use of standard materials|
+||cost|
+|2|safety|
+||easy of use|
+||portability|
+||use of standard materials|
+||cost|
+|3|safety|
+||easy of use|
+||portability|
+||use of standard materials|
+||cost|
+|4|safety|
+||easy of use|
+||portability|
+||use of standard materials|
+||cost|
