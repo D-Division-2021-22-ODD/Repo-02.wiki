@@ -23,11 +23,11 @@
 ## justification for the score given
 |design.no|objective|score alloted|justification for the score|
 |---------|---------|-------------|---------------------------|
-|1|safety|8|
-||easy of use|4|
-||portability|0|
-||use of standard materials|3|
-||cost|5|
+|1|safety|8|because of the size|
+||easy of use|4|lots of instruments|
+||portability|0|size is big|
+||use of standard materials|3|usage of conver belts|
+||cost|5|usage of lot of materials and conver belt|
 |2|safety|8|
 ||easy of use|3|
 ||portability|-1|
